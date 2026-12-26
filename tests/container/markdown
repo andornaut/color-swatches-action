@@ -1,3 +1,7 @@
 #!/bin/sh
 set -eu
-exec ./node_modules/.bin/markdownlint-cli2
+if [ ! -d node_modules ]; then
+    export HUSKY=0
+    npm ci --maxsockets=1 --no-audit --no-fund >&2
+fi
+exec npm run --silent lint:markdown

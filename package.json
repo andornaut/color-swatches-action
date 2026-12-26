@@ -14,6 +14,7 @@
   "scripts": {
     "prepare": "husky",
     "lint": "prettier --check . && eslint --max-warnings 0 .",
+    "lint:markdown": "markdownlint-cli2",
     "format": "prettier --write . && eslint --fix ."
   },
   "//": "WORKAROUND: https://github.com/advisories/GHSA-g3hv-75wg-m249. Remove when upstream dependency ranges require patched minimatch versions.",
